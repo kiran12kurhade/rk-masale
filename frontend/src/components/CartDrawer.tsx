@@ -1,3 +1,4 @@
+// [kiran] CartDrawer Sidebar view displaying current selections, totals, and link to Checkout
 import React from 'react';
 import { X, Trash2, Plus, Minus, ShoppingBag } from 'lucide-react';
 import { useCart } from '../context/CartContext';

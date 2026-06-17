@@ -1,3 +1,4 @@
+// [kiran] Hero Showcase Section displaying slogans and brand identity
 import React from 'react';
 
 const Hero: React.FC = () => {

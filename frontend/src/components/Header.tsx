@@ -1,3 +1,4 @@
+// [kiran] Navigation Header with categories filter, search, and Cart Trigger
 import React from 'react';
 import { ShoppingBag, Search, ShieldCheck } from 'lucide-react';
 import { useCart } from '../context/CartContext';

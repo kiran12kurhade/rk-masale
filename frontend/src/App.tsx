@@ -1,3 +1,4 @@
+// [kiran] Main App router and controller coordinating storefront and admin views
 import React, { useState, useEffect } from 'react';
 import Header from './components/Header';
 import Hero from './components/Hero';

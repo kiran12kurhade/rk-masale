@@ -1,3 +1,4 @@
+// [kiran] Root mounting point wrapping the app in Cart Context
 import React from 'react'
 import ReactDOM from 'react-dom/client'
 import App from './App'

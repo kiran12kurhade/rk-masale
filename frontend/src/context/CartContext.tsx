@@ -1,3 +1,4 @@
+// [kiran] Cart Context provider to manage global shopping cart state with local storage persistence
 import React, { createContext, useContext, useState, useEffect } from 'react';
 
 export interface CartItem {

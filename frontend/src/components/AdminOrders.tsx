@@ -1,3 +1,4 @@
+// [kiran] AdminOrders view to list client purchases and update fulfillment status
 import React, { useState, useEffect } from 'react';
 import { Truck, CheckCircle, Clock, Calendar, Phone, MapPin } from 'lucide-react';
 

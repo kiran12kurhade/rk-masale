@@ -1,3 +1,4 @@
+// [kiran] ProductCard Component with weight pill price-switch logic
 import React, { useState } from 'react';
 import { ShoppingCart } from 'lucide-react';
 import { useCart } from '../context/CartContext';

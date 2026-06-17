@@ -1,3 +1,4 @@
+// [kiran] Checkout Modal Form collecting customer info and initiating Razorpay SDK payments
 import React, { useState } from 'react';
 import { X, CreditCard, Loader2 } from 'lucide-react';
 import { useCart } from '../context/CartContext';
