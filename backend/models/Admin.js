@@ -1,3 +1,4 @@
+// [kiran] Admin Schema database definition
 import mongoose from 'mongoose';
 
 const adminSchema = new mongoose.Schema({

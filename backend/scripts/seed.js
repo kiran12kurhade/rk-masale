@@ -1,3 +1,4 @@
+// [kiran] Database seeding script populating initial admin and spice catalog
 import mongoose from 'mongoose';
 import bcrypt from 'bcryptjs';
 import dotenv from 'dotenv';

@@ -1,3 +1,4 @@
+// [kiran] Product Schema database definition with weight-based options
 import mongoose from 'mongoose';
 
 const weightOptionSchema = new mongoose.Schema({

@@ -1,3 +1,4 @@
+// [kiran] Order Schema database definition logging purchases and transaction states
 import mongoose from 'mongoose';
 
 const orderItemSchema = new mongoose.Schema({

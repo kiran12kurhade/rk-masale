@@ -1,3 +1,4 @@
+// [kiran] Nodemailer utility sending HTML invoices to the business inbox
 import nodemailer from 'nodemailer';
 
 // Configure the Gmail SMTP transporter

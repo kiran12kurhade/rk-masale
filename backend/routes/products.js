@@ -1,3 +1,4 @@
+// [kiran] Spice Products CRUD routes with public fetch and admin authorization guards
 import express from 'express';
 import Product from '../models/Product.js';
 import verifyAdminToken from '../middleware/auth.js';

@@ -1,3 +1,4 @@
+// [kiran] Express API Server configuration connecting to MongoDB Atlas and routing requests
 import express from 'express';
 import mongoose from 'mongoose';
 import cors from 'cors';

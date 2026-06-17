@@ -1,3 +1,4 @@
+// [kiran] Admin Authorization Middleware verifying JWT headers
 import jwt from 'jsonwebtoken';
 
 const verifyAdminToken = (req, res, next) => {
